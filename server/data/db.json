@@ -1,0 +1,1225 @@
+{
+  "users": [],
+  "products": [
+    {
+      "_id": "prod-1",
+      "slug": "apple-iphone-13-pro-128gb",
+      "title": "Apple iPhone 13 Pro (128 GB, Sierra Blue)",
+      "brand": "Apple",
+      "category": "Mobiles",
+      "subCategory": "Smartphones",
+      "price": 79999,
+      "mrp": 119900,
+      "rating": 4.7,
+      "reviewCount": 4821,
+      "assured": true,
+      "stock": 18,
+      "featured": true,
+      "flashDeal": true,
+      "highlights": [
+        "128 GB ROM | 6.1 inch Super Retina XDR ProMotion Display",
+        "12MP + 12MP + 12MP Triple Pro Camera System | 12MP TrueDepth Front",
+        "A15 Bionic Chip with 5-core GPU for console-grade speed",
+        "Ceramic Shield front & IP68 water resistance"
+      ],
+      "description": "Engineered with a ProMotion 120Hz OLED display, cinematic mode video recording, and the blazing A15 Bionic processor. Delivered in sealed packaging with Lynxes Assured warranty verification.",
+      "specs": {
+        "Display": "6.1\" Super Retina XDR (120Hz)",
+        "Processor": "Apple A15 Bionic",
+        "Storage": "128 GB",
+        "Camera": "12MP Triple Pro + LiDAR",
+        "Battery": "Up to 22 hours video playback",
+        "Warranty": "1 Year Brand Warranty"
+      },
+      "variants": {
+        "colors": [
+          "Sierra Blue",
+          "Graphite",
+          "Gold"
+        ],
+        "sizes": [
+          "128 GB",
+          "256 GB",
+          "512 GB"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp",
+        "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/thumbnail.webp"
+      ],
+      "seller": "Lynxes Retail Pvt. Ltd.",
+      "deliveryDays": 2,
+      "reviews": [
+        {
+          "userId": "seed-1",
+          "userName": "Aarav Sharma",
+          "rating": 5,
+          "title": "Best camera phone in this price!",
+          "comment": "ProMotion 120Hz feels silky smooth and battery easily lasts a full day. Packaging from Lynxes was super secure.",
+          "verified": true,
+          "createdAt": "2026-11-18T10:20:00.000Z"
+        },
+        {
+          "userId": "seed-2",
+          "userName": "Priya Nair",
+          "rating": 4,
+          "title": "Quite good value during the sale",
+          "comment": "Got it within 2 days with exchange offer. Night photography is extraordinary.",
+          "verified": true,
+          "createdAt": "2026-12-02T14:45:00.000Z"
+        }
+      ],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-2",
+      "slug": "oppo-f19-pro-plus-5g",
+      "title": "Oppo F19 Pro+ 5G (8 GB RAM, 128 GB)",
+      "brand": "Oppo",
+      "category": "Mobiles",
+      "subCategory": "Smartphones",
+      "price": 21990,
+      "mrp": 29990,
+      "rating": 4.3,
+      "reviewCount": 1924,
+      "assured": true,
+      "stock": 34,
+      "featured": false,
+      "flashDeal": true,
+      "highlights": [
+        "8 GB RAM | 128 GB ROM | Expandable up to 256 GB",
+        "6.43 inch FHD+ Super AMOLED Display",
+        "48MP + 8MP + 2MP + 2MP Quad Camera | 16MP Front",
+        "50W Flash Charge with 4310 mAh Battery"
+      ],
+      "description": "Slim, lightweight 5G smartphone featuring AI Highlight Portrait Video, rapid 50W flash charging, and a vivid Super AMOLED display tuned for effortless everyday multitasking.",
+      "specs": {
+        "Display": "6.43\" FHD+ Super AMOLED",
+        "Processor": "Dimensity 800U 5G",
+        "RAM": "8 GB",
+        "Storage": "128 GB",
+        "Charging": "50W Flash Charge"
+      },
+      "variants": {
+        "colors": [
+          "Fluid Black",
+          "Space Silver"
+        ],
+        "sizes": [
+          "128 GB",
+          "256 GB"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/thumbnail.webp"
+      ],
+      "seller": "Lynxes Retail Pvt. Ltd.",
+      "deliveryDays": 2,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-3",
+      "slug": "realme-c35-glowing-green",
+      "title": "Realme C35 (4 GB RAM, 64 GB Storage)",
+      "brand": "Realme",
+      "category": "Mobiles",
+      "subCategory": "Smartphones",
+      "price": 11499,
+      "mrp": 15999,
+      "rating": 4.2,
+      "reviewCount": 3110,
+      "assured": true,
+      "stock": 42,
+      "featured": false,
+      "flashDeal": false,
+      "highlights": [
+        "4 GB RAM | 64 GB ROM | Triple Slot Tray",
+        "6.6 inch Full HD+ Display",
+        "50MP AI Triple Camera | 5000 mAh Battery",
+        "8.1mm Ultra-Slim Right-Angle Bezel Design"
+      ],
+      "description": "A stylish budget powerhouse packing a crisp Full HD+ display, 50MP main sensor, and massive 5000 mAh battery inside a sleek 8.1mm chassis.",
+      "specs": {
+        "Display": "6.6\" FHD+ LCD",
+        "Processor": "Unisoc T616 Octa-Core",
+        "RAM": "4 GB",
+        "Battery": "5000 mAh (18W Fast Charge)"
+      },
+      "variants": {
+        "colors": [
+          "Glowing Green",
+          "Glowing Black"
+        ],
+        "sizes": [
+          "64 GB",
+          "128 GB"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp"
+      ],
+      "seller": "SuperTech Distributors",
+      "deliveryDays": 3,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-4",
+      "slug": "samsung-galaxy-tab-s8-plus",
+      "title": "Samsung Galaxy Tab S8+ (12.4\" Super AMOLED, S-Pen)",
+      "brand": "Samsung",
+      "category": "Mobiles",
+      "subCategory": "Tablets",
+      "price": 62990,
+      "mrp": 84999,
+      "rating": 4.6,
+      "reviewCount": 842,
+      "assured": true,
+      "stock": 15,
+      "featured": true,
+      "flashDeal": false,
+      "highlights": [
+        "12.4 inch 120Hz Super AMOLED Display with S-Pen Included",
+        "Snapdragon 8 Gen 1 Processor | 8 GB RAM | 128 GB Storage",
+        "10,090 mAh Battery with 45W Super Fast Charging",
+        "Quad AKG Tuned Speakers with Dolby Atmos"
+      ],
+      "description": "Create, sketch, edit, and multitask with desktop-class Samsung DeX and ultra-low-latency S-Pen right out of the box.",
+      "specs": {
+        "Display": "12.4\" sAMOLED 120Hz",
+        "Processor": "Snapdragon 8 Gen 1",
+        "Audio": "Quad AKG + Dolby Atmos",
+        "Battery": "10,090 mAh"
+      },
+      "variants": {
+        "colors": [
+          "Graphite",
+          "Silver"
+        ],
+        "sizes": [
+          "128 GB",
+          "256 GB"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/thumbnail.webp"
+      ],
+      "seller": "Lynxes Retail Pvt. Ltd.",
+      "deliveryDays": 2,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-5",
+      "slug": "apple-macbook-pro-14-space-grey",
+      "title": "Apple MacBook Pro 14\" (M3 Pro, 16 GB, 512 GB SSD)",
+      "brand": "Apple",
+      "category": "Laptops",
+      "subCategory": "Pro Laptops",
+      "price": 164990,
+      "mrp": 199900,
+      "rating": 4.9,
+      "reviewCount": 1412,
+      "assured": true,
+      "stock": 9,
+      "featured": true,
+      "flashDeal": true,
+      "highlights": [
+        "14.2 inch Liquid Retina XDR Display (120Hz ProMotion)",
+        "Apple M3 Pro chip with 18-hour battery life",
+        "16 GB Unified Memory | 512 GB Superfast SSD",
+        "HDMI, SDXC, MagSafe 3 & three Thunderbolt 4 ports"
+      ],
+      "description": "Pro performance meets astonishing efficiency. Built for developers, filmmakers, and creators who demand zero compromises on display accuracy and silence.",
+      "specs": {
+        "Display": "14.2\" Liquid Retina XDR",
+        "Memory": "16 GB Unified",
+        "Storage": "512 GB NVMe SSD",
+        "Weight": "1.6 kg",
+        "OS": "macOS Sequoia"
+      },
+      "variants": {
+        "colors": [
+          "Space Grey",
+          "Silver"
+        ],
+        "sizes": [
+          "512 GB",
+          "1 TB"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp"
+      ],
+      "seller": "Lynxes Retail Pvt. Ltd.",
+      "deliveryDays": 2,
+      "reviews": [
+        {
+          "userId": "seed-3",
+          "userName": "Rohan Verma",
+          "rating": 5,
+          "title": "Developer dream machine",
+          "comment": "Compiles massive projects effortlessly without spinning the fans. Worth every rupee.",
+          "verified": true,
+          "createdAt": "2026-12-08T09:10:00.000Z"
+        }
+      ],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-6",
+      "slug": "asus-zenbook-pro-dual-screen",
+      "title": "Asus Zenbook Pro Duo (Intel i7, 16 GB, 1 TB SSD)",
+      "brand": "Asus",
+      "category": "Laptops",
+      "subCategory": "Creator Laptops",
+      "price": 129990,
+      "mrp": 169990,
+      "rating": 4.5,
+      "reviewCount": 620,
+      "assured": true,
+      "stock": 11,
+      "featured": true,
+      "flashDeal": false,
+      "highlights": [
+        "Dual 4K OLED Touch Display + Tilting ScreenPad Plus",
+        "Intel Core i7 13th Gen | 16 GB DDR5 | 1 TB SSD",
+        "NVIDIA GeForce RTX Studio Graphics",
+        "Includes Stylus Pen & Leather Sleeve"
+      ],
+      "description": "Double your creative canvas anywhere. ScreenPad Plus seamlessly extends your timeline, chat, or code reference directly above the keyboard.",
+      "specs": {
+        "Display": "15.6\" 4K OLED + 14\" ScreenPad",
+        "CPU": "Intel Core i7",
+        "Storage": "1 TB SSD",
+        "Graphics": "NVIDIA RTX"
+      },
+      "variants": {
+        "colors": [
+          "Celestial Blue"
+        ],
+        "sizes": [
+          "16 GB / 1 TB"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/thumbnail.webp"
+      ],
+      "seller": "ComputeHub Official",
+      "deliveryDays": 3,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-7",
+      "slug": "dell-xps-13-9300",
+      "title": "Dell XPS 13 9300 (13.4\" FHD+, Core i7, 16 GB)",
+      "brand": "Dell",
+      "category": "Laptops",
+      "subCategory": "Ultrabooks",
+      "price": 94990,
+      "mrp": 128990,
+      "rating": 4.6,
+      "reviewCount": 938,
+      "assured": true,
+      "stock": 14,
+      "featured": false,
+      "flashDeal": true,
+      "highlights": [
+        "InfinityEdge 4-sided Bezeless 13.4\" FHD+ Display",
+        "CNC Machined Aluminum with Carbon Fiber Palm Rest",
+        "Intel Core i7 | 16 GB LPDDR4x | 512 GB PCIe SSD",
+        "Featherweight 1.2 kg Ultrabook"
+      ],
+      "description": "Iconic compact engineering with a razor-thin InfinityEdge screen and tactile backlit keyboard built for effortless mobility.",
+      "specs": {
+        "Display": "13.4\" InfinityEdge FHD+",
+        "Weight": "1.2 kg",
+        "Battery": "Up to 14 hours",
+        "Build": "CNC Aluminum"
+      },
+      "variants": {
+        "colors": [
+          "Platinum Silver",
+          "Frost White"
+        ],
+        "sizes": [
+          "512 GB",
+          "1 TB"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/thumbnail.webp"
+      ],
+      "seller": "ComputeHub Official",
+      "deliveryDays": 2,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-8",
+      "slug": "apple-airpods-max-silver",
+      "title": "Apple AirPods Max Over-Ear ANC Headphones (Silver)",
+      "brand": "Apple",
+      "category": "Electronics",
+      "subCategory": "Audio",
+      "price": 47990,
+      "mrp": 59900,
+      "rating": 4.8,
+      "reviewCount": 2340,
+      "assured": true,
+      "stock": 20,
+      "featured": true,
+      "flashDeal": true,
+      "highlights": [
+        "Active Noise Cancellation with Transparency Mode",
+        "Spatial Audio with Dynamic Head Tracking",
+        "Anodized Aluminum Cups & Knit-Mesh Canopy",
+        "Up to 20 hours of High-Fidelity listening"
+      ],
+      "description": "Studio-grade acoustic engineering wrapped in breathable knit mesh and memory-foam ear cushions for immersive listening all day long.",
+      "specs": {
+        "Type": "Over-Ear Wireless",
+        "ANC": "Active Noise Cancellation",
+        "Battery": "20 Hours",
+        "Connectivity": "Bluetooth 5.0 + H1 Chip"
+      },
+      "variants": {
+        "colors": [
+          "Silver",
+          "Space Grey",
+          "Sky Blue"
+        ],
+        "sizes": [
+          "Standard"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp",
+        "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp"
+      ],
+      "seller": "Lynxes Retail Pvt. Ltd.",
+      "deliveryDays": 1,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-9",
+      "slug": "apple-airpods-wireless",
+      "title": "Apple AirPods (True Wireless Stereo, Charging Case)",
+      "brand": "Apple",
+      "category": "Electronics",
+      "subCategory": "Earbuds",
+      "price": 11499,
+      "mrp": 14900,
+      "rating": 4.6,
+      "reviewCount": 8910,
+      "assured": true,
+      "stock": 55,
+      "featured": false,
+      "flashDeal": false,
+      "highlights": [
+        "Effortless one-tap setup across all devices",
+        "Up to 24 hours total battery with charging case",
+        "Dual beamforming microphones for crisp voice calls",
+        "Automatic in-ear detection & hands-free Siri"
+      ],
+      "description": "Iconic wireless earbuds with instant pairing, rich balanced acoustics, and a pocket-friendly charging case built for daily commutes.",
+      "specs": {
+        "Type": "In-Ear TWS",
+        "Battery": "5 hrs (24 hrs w/ case)",
+        "Mic": "Dual Beamforming",
+        "Weight": "4 g per bud"
+      },
+      "variants": {
+        "colors": [
+          "White"
+        ],
+        "sizes": [
+          "Standard"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp"
+      ],
+      "seller": "Lynxes Retail Pvt. Ltd.",
+      "deliveryDays": 1,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-10",
+      "slug": "amazon-echo-plus-smart-speaker",
+      "title": "Amazon Echo Plus Smart Speaker with Built-in Zigbee Hub",
+      "brand": "Amazon",
+      "category": "Electronics",
+      "subCategory": "Smart Home",
+      "price": 7499,
+      "mrp": 14999,
+      "rating": 4.4,
+      "reviewCount": 3420,
+      "assured": true,
+      "stock": 28,
+      "featured": false,
+      "flashDeal": true,
+      "highlights": [
+        "360° Dolby-powered room-filling audio",
+        "Built-in Zigbee Smart Home Hub for lights & plugs",
+        "Far-field 7-microphone array hears you across the room",
+        "Dedicated mic-off privacy button"
+      ],
+      "description": "Control your entire smart home by voice, stream crisp lossless playlists, set alarms, and get real-time weather and news updates hands-free.",
+      "specs": {
+        "Audio": "3.0\" Woofer + 0.8\" Tweeter",
+        "Assistant": "Alexa Built-in",
+        "Connectivity": "Wi-Fi, Bluetooth, Zigbee"
+      },
+      "variants": {
+        "colors": [
+          "Charcoal",
+          "Heather Grey"
+        ],
+        "sizes": [
+          "Standard"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/thumbnail.webp"
+      ],
+      "seller": "SmartLiving Store",
+      "deliveryDays": 2,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-11",
+      "slug": "apple-homepod-mini-cosmic",
+      "title": "Apple HomePod Mini Smart Speaker (Cosmic Grey)",
+      "brand": "Apple",
+      "category": "Electronics",
+      "subCategory": "Smart Home",
+      "price": 8490,
+      "mrp": 10900,
+      "rating": 4.5,
+      "reviewCount": 1120,
+      "assured": true,
+      "stock": 22,
+      "featured": false,
+      "flashDeal": false,
+      "highlights": [
+        "Computational audio for surprisingly deep 360° sound",
+        "Seamless Intercom across rooms",
+        "Seamless handoff from iPhone by tapping the top",
+        "Works as a HomeKit & Thread border router"
+      ],
+      "description": "Compact acoustic sphere delivering rich room-filling sound wrapped in seamless acoustic fabric.",
+      "specs": {
+        "Shape": "3.3\" Spherical Fabric",
+        "Chip": "Apple S5",
+        "Connectivity": "Wi-Fi, Thread, UWB"
+      },
+      "variants": {
+        "colors": [
+          "Cosmic Grey",
+          "White"
+        ],
+        "sizes": [
+          "Standard"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp"
+      ],
+      "seller": "Lynxes Retail Pvt. Ltd.",
+      "deliveryDays": 2,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-12",
+      "slug": "nike-air-jordan-1-red-black",
+      "title": "Nike Air Jordan 1 High OG (Crimson & Obsidian)",
+      "brand": "Nike",
+      "category": "Footwear",
+      "subCategory": "Sneakers",
+      "price": 11995,
+      "mrp": 16995,
+      "rating": 4.8,
+      "reviewCount": 3890,
+      "assured": true,
+      "stock": 16,
+      "featured": true,
+      "flashDeal": true,
+      "highlights": [
+        "Genuine full-grain leather upper with signature color blocking",
+        "Encapsulated Air-Sole unit for lightweight cushioning",
+        "Solid rubber outsole with deep pivot traction",
+        "Matches the iconic Lynxes Crimson palette!"
+      ],
+      "description": "The legendary basketball silhouette reimagined with bold crimson overlays and timeless streetwear appeal.",
+      "specs": {
+        "Material": "Full-Grain Leather",
+        "Sole": "Air-Sole Rubber",
+        "Closure": "Lace-Up",
+        "Occasion": "Casual / Streetwear"
+      },
+      "variants": {
+        "colors": [
+          "Red & Black"
+        ],
+        "sizes": [
+          "UK 7",
+          "UK 8",
+          "UK 9",
+          "UK 10",
+          "UK 11"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp"
+      ],
+      "seller": "Lynxes Fashion Hub",
+      "deliveryDays": 2,
+      "reviews": [
+        {
+          "userId": "seed-4",
+          "userName": "Kabir Mehta",
+          "rating": 5,
+          "title": "100% authentic heat!",
+          "comment": "Came double-boxed with Lynxes Assured authenticity tag. Comfort and finish are unreal.",
+          "verified": true,
+          "createdAt": "2026-12-10T18:05:00.000Z"
+        }
+      ],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-13",
+      "slug": "puma-future-rider-trainers",
+      "title": "Puma Future Rider Play On Trainers",
+      "brand": "Puma",
+      "category": "Footwear",
+      "subCategory": "Running & Casual",
+      "price": 4499,
+      "mrp": 8999,
+      "rating": 4.4,
+      "reviewCount": 1640,
+      "assured": true,
+      "stock": 30,
+      "featured": false,
+      "flashDeal": false,
+      "highlights": [
+        "Slim Federbein shock-absorbing rubber outsole",
+        "Breathable nylon mesh upper with suede overlays",
+        "Featherweight Rider Foam midsole",
+        "Retro-80s vibrant panel styling"
+      ],
+      "description": "Born from the 1980s Fast Rider legacy, tuned for modern streets with ultra-responsive cushioning.",
+      "specs": {
+        "Material": "Nylon / Suede Overlay",
+        "Midsole": "Rider Foam",
+        "Closure": "Lace-Up"
+      },
+      "variants": {
+        "colors": [
+          "Multi Retro"
+        ],
+        "sizes": [
+          "UK 7",
+          "UK 8",
+          "UK 9",
+          "UK 10"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/thumbnail.webp"
+      ],
+      "seller": "Lynxes Fashion Hub",
+      "deliveryDays": 3,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-14",
+      "slug": "men-blue-black-check-shirt",
+      "title": "Fashion Trends Men Slim Fit Checkered Casual Shirt",
+      "brand": "Fashion Trends",
+      "category": "Fashion",
+      "subCategory": "Men Shirts",
+      "price": 899,
+      "mrp": 2299,
+      "rating": 4.2,
+      "reviewCount": 5412,
+      "assured": true,
+      "stock": 70,
+      "featured": false,
+      "flashDeal": true,
+      "highlights": [
+        "100% Breathable Brushed Cotton Flannel",
+        "Tailored Slim Fit with Curved Hem",
+        "Button-down collar & single chest pocket",
+        "Pre-washed for zero shrinkage"
+      ],
+      "description": "A wardrobe staple crafted from ultra-soft brushed cotton checks that transition smoothly from campus lectures to weekend outings.",
+      "specs": {
+        "Fabric": "100% Cotton",
+        "Fit": "Slim Fit",
+        "Pattern": "Checkered",
+        "Sleeve": "Full Sleeve"
+      },
+      "variants": {
+        "colors": [
+          "Blue & Black"
+        ],
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/thumbnail.webp"
+      ],
+      "seller": "Lynxes Fashion Hub",
+      "deliveryDays": 2,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-15",
+      "slug": "man-plaid-classic-shirt",
+      "title": "Classic Wear Men Relaxed Plaid Overshirt",
+      "brand": "Classic Wear",
+      "category": "Fashion",
+      "subCategory": "Men Shirts",
+      "price": 1149,
+      "mrp": 2499,
+      "rating": 4.3,
+      "reviewCount": 2180,
+      "assured": true,
+      "stock": 48,
+      "featured": false,
+      "flashDeal": false,
+      "highlights": [
+        "Heavyweight breathable cotton twill weave",
+        "Easy layering silhouette for all seasons",
+        "Fade-resistant yarn-dyed plaid pattern"
+      ],
+      "description": "Pair it over a crisp white tee or buttoned solo. Designed for effortless comfort and crisp structured drape.",
+      "specs": {
+        "Fabric": "Cotton Twill",
+        "Fit": "Regular / Relaxed",
+        "Care": "Machine Wash Cold"
+      },
+      "variants": {
+        "colors": [
+          "Earth Plaid"
+        ],
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/thumbnail.webp"
+      ],
+      "seller": "Lynxes Fashion Hub",
+      "deliveryDays": 3,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-16",
+      "slug": "heshe-womens-leather-tote",
+      "title": "Heshe Women's Genuine Leather Structured Handbag",
+      "brand": "Heshe",
+      "category": "Fashion",
+      "subCategory": "Bags",
+      "price": 3499,
+      "mrp": 6999,
+      "rating": 4.6,
+      "reviewCount": 1295,
+      "assured": true,
+      "stock": 25,
+      "featured": true,
+      "flashDeal": false,
+      "highlights": [
+        "Supple full-grain cowhide leather finish",
+        "Detachable crossbody strap + top handles",
+        "Multiple zipped compartments fit tablet & essentials",
+        "Brushed gunmetal hardware"
+      ],
+      "description": "Refined minimalist silhouette handcrafted to carry office essentials, cosmetics, and tech with effortless poise.",
+      "specs": {
+        "Material": "Genuine Leather",
+        "Compartments": "3 Main + 2 Zip Pockets",
+        "Closure": "Magnetic + Zip"
+      },
+      "variants": {
+        "colors": [
+          "Cognac",
+          "Noir Black"
+        ],
+        "sizes": [
+          "Medium"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/thumbnail.webp"
+      ],
+      "seller": "Atelier Luxe",
+      "deliveryDays": 3,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-17",
+      "slug": "black-evening-gown",
+      "title": "Atelier Noir Women's Sculpted Evening Gown",
+      "brand": "Atelier Noir",
+      "category": "Fashion",
+      "subCategory": "Dresses",
+      "price": 2799,
+      "mrp": 5999,
+      "rating": 4.5,
+      "reviewCount": 780,
+      "assured": true,
+      "stock": 19,
+      "featured": false,
+      "flashDeal": false,
+      "highlights": [
+        "Flowy crepe blend with satin inner lining",
+        "Flattering tailored waistline & concealed back zip",
+        "Ideal for cocktail evenings and formal receptions"
+      ],
+      "description": "Statement evening elegance featuring clean architectural draping and effortless movement.",
+      "specs": {
+        "Fabric": "Poly-Crepe w/ Satin Lining",
+        "Length": "Full Length",
+        "Care": "Dry Clean Recommended"
+      },
+      "variants": {
+        "colors": [
+          "Jet Black"
+        ],
+        "sizes": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/thumbnail.webp"
+      ],
+      "seller": "Atelier Luxe",
+      "deliveryDays": 3,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-18",
+      "slug": "classic-polarized-sunglasses",
+      "title": "Fashion Shades Classic UV400 Polarized Sunglasses",
+      "brand": "Fashion Shades",
+      "category": "Fashion",
+      "subCategory": "Eyewear",
+      "price": 1299,
+      "mrp": 2999,
+      "rating": 4.3,
+      "reviewCount": 2410,
+      "assured": true,
+      "stock": 60,
+      "featured": false,
+      "flashDeal": false,
+      "highlights": [
+        "100% UV400 Protection Polarized Lenses",
+        "Lightweight Acetate Frame with Spring Hinges",
+        "Includes hard leatherette case & microfiber cloth"
+      ],
+      "description": "Cut harsh road glare and stay razor sharp under bright skies with timeless unisex frames.",
+      "specs": {
+        "Lens": "Polarized UV400",
+        "Frame": "Acetate",
+        "Shape": "Classic Wayfarer"
+      },
+      "variants": {
+        "colors": [
+          "Matte Black",
+          "Tortoise"
+        ],
+        "sizes": [
+          "Free Size"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp"
+      ],
+      "seller": "Lynxes Fashion Hub",
+      "deliveryDays": 2,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-19",
+      "slug": "brown-leather-analog-watch",
+      "title": "Fashion Timepieces Heritage Brown Leather Analog Watch",
+      "brand": "Fashion Timepieces",
+      "category": "Watches",
+      "subCategory": "Analog",
+      "price": 3999,
+      "mrp": 7999,
+      "rating": 4.5,
+      "reviewCount": 1875,
+      "assured": true,
+      "stock": 26,
+      "featured": true,
+      "flashDeal": true,
+      "highlights": [
+        "Japanese Quartz Movement for precision timekeeping",
+        "Stitched Genuine Brown Leather Strap",
+        "Scratch-resistant Mineral Crystal Dial",
+        "50m Water Resistance"
+      ],
+      "description": "Minimalist sunray dial paired with rich saddle-brown leather makes this watch an instant classic for boardrooms and weekends.",
+      "specs": {
+        "Movement": "Japanese Quartz",
+        "DialSize": "42 mm",
+        "WaterResistance": "5 ATM (50m)",
+        "Strap": "Genuine Leather"
+      },
+      "variants": {
+        "colors": [
+          "Saddle Brown"
+        ],
+        "sizes": [
+          "42 mm"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp"
+      ],
+      "seller": "ChronoCraft India",
+      "deliveryDays": 2,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-20",
+      "slug": "apple-watch-series-4-gold",
+      "title": "Apple Watch Series 4 GPS (44mm, Gold Aluminum)",
+      "brand": "Apple",
+      "category": "Watches",
+      "subCategory": "Smartwatches",
+      "price": 22990,
+      "mrp": 36900,
+      "rating": 4.7,
+      "reviewCount": 2650,
+      "assured": true,
+      "stock": 13,
+      "featured": false,
+      "flashDeal": false,
+      "highlights": [
+        "Edge-to-Edge LTPO OLED Retina Display",
+        "Optical & Electrical Heart Rate Sensor with ECG",
+        "Swimproof 50m WR with automatic workout tracking",
+        "All-day 18-hour battery life"
+      ],
+      "description": "Track workouts, monitor heart health, answer calls from your wrist, and stay effortlessly connected.",
+      "specs": {
+        "Display": "44mm LTPO OLED",
+        "Sensors": "ECG, Optical HR, Accelerometer",
+        "WR": "50m Swimproof"
+      },
+      "variants": {
+        "colors": [
+          "Gold",
+          "Space Grey"
+        ],
+        "sizes": [
+          "40mm",
+          "44mm"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp"
+      ],
+      "seller": "Lynxes Retail Pvt. Ltd.",
+      "deliveryDays": 2,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-21",
+      "slug": "annibale-colombo-sofa",
+      "title": "Annibale Colombo Velvet 3-Seater Lounge Sofa",
+      "brand": "Annibale Colombo",
+      "category": "Home",
+      "subCategory": "Furniture",
+      "price": 42990,
+      "mrp": 68990,
+      "rating": 4.6,
+      "reviewCount": 310,
+      "assured": true,
+      "stock": 6,
+      "featured": true,
+      "flashDeal": false,
+      "highlights": [
+        "Solid kiln-dried hardwood internal frame",
+        "High-resilience pocket spring foam cushions",
+        "Stain-resistant luxury woven upholstery",
+        "Complimentary white-glove room installation"
+      ],
+      "description": "Anchor your living room with architectural Italian lines and sink-in comfort engineered to last a decade.",
+      "specs": {
+        "Seating": "3-Seater",
+        "Frame": "Solid Hardwood",
+        "Dimensions": "215 × 92 × 84 cm",
+        "Warranty": "3 Years Structural"
+      },
+      "variants": {
+        "colors": [
+          "Slate Grey",
+          "Warm Beige"
+        ],
+        "sizes": [
+          "3-Seater"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp"
+      ],
+      "seller": "Lynxes Living",
+      "deliveryDays": 5,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-22",
+      "slug": "bedside-table-african-cherry",
+      "title": "Furniture Co. African Cherry Wood Bedside Table",
+      "brand": "Furniture Co.",
+      "category": "Home",
+      "subCategory": "Furniture",
+      "price": 8990,
+      "mrp": 14990,
+      "rating": 4.4,
+      "reviewCount": 540,
+      "assured": true,
+      "stock": 17,
+      "featured": false,
+      "flashDeal": false,
+      "highlights": [
+        "Natural African Cherry veneer finish",
+        "Soft-close dual storage drawers",
+        "Brushed brass pull handles"
+      ],
+      "description": "Warm organic grain and clutter-free storage crafted to complement contemporary and mid-century bedrooms alike.",
+      "specs": {
+        "Material": "Engineered Wood + Cherry Veneer",
+        "Drawers": "2 Soft-Close",
+        "Assembly": "Pre-Assembled"
+      },
+      "variants": {
+        "colors": [
+          "African Cherry"
+        ],
+        "sizes": [
+          "Standard"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/thumbnail.webp"
+      ],
+      "seller": "Lynxes Living",
+      "deliveryDays": 4,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-23",
+      "slug": "house-showpiece-botanical-plant",
+      "title": "UrbanLeaf Ceramic Indoor Showpiece Plant",
+      "brand": "UrbanLeaf",
+      "category": "Home",
+      "subCategory": "Decor",
+      "price": 1299,
+      "mrp": 2499,
+      "rating": 4.3,
+      "reviewCount": 1520,
+      "assured": true,
+      "stock": 50,
+      "featured": false,
+      "flashDeal": false,
+      "highlights": [
+        "Lifelike UV-resistant foliage with matte ceramic planter",
+        "Zero watering or sunlight required",
+        "Instant upgrade for desks, shelves & living rooms"
+      ],
+      "description": "Bring lush calm serenity to your workspace or reading nook with zero maintenance hassle.",
+      "specs": {
+        "Planter": "Matte Glazed Ceramic",
+        "Height": "34 cm",
+        "Maintenance": "Wipe Dry"
+      },
+      "variants": {
+        "colors": [
+          "White Pot"
+        ],
+        "sizes": [
+          "34 cm"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/thumbnail.webp"
+      ],
+      "seller": "Lynxes Living",
+      "deliveryDays": 2,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-24",
+      "slug": "calvin-klein-ck-one-edt",
+      "title": "Calvin Klein CK One Eau De Toilette (100 ml, Unisex)",
+      "brand": "Calvin Klein",
+      "category": "Beauty",
+      "subCategory": "Fragrances",
+      "price": 3199,
+      "mrp": 4950,
+      "rating": 4.6,
+      "reviewCount": 4102,
+      "assured": true,
+      "stock": 36,
+      "featured": true,
+      "flashDeal": true,
+      "highlights": [
+        "Fresh citrus green tea & bergamot top notes",
+        "Warm musk & amber dry-down lasting 6–8 hours",
+        "100% Authentic Imported Fragrance with batch code"
+      ],
+      "description": "The iconic clean unisex fragrance loved worldwide — crisp, uplifting, and effortlessly wearable every day.",
+      "specs": {
+        "Volume": "100 ml",
+        "Concentration": "Eau De Toilette",
+        "Family": "Citrus Aromatic",
+        "Gender": "Unisex"
+      },
+      "variants": {
+        "colors": [
+          "Clear"
+        ],
+        "sizes": [
+          "100 ml",
+          "200 ml"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp"
+      ],
+      "seller": "Lynxes Beauty Store",
+      "deliveryDays": 2,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    },
+    {
+      "_id": "prod-25",
+      "slug": "glamour-eyeshadow-palette-mirror",
+      "title": "Glamour Beauty 12-Shade Eyeshadow Palette with Mirror",
+      "brand": "Glamour Beauty",
+      "category": "Beauty",
+      "subCategory": "Makeup",
+      "price": 1199,
+      "mrp": 2199,
+      "rating": 4.4,
+      "reviewCount": 1680,
+      "assured": true,
+      "stock": 44,
+      "featured": false,
+      "flashDeal": false,
+      "highlights": [
+        "Velvet matte & luminous shimmer pigments",
+        "Built-in full-size travel vanity mirror",
+        "Paraben-free, cruelty-free long-wear formula"
+      ],
+      "description": "Build effortless daytime neutrals or dramatic evening smokey looks with ultra-blendable richly pigmented shades.",
+      "specs": {
+        "Shades": "12 Curated Shades",
+        "Finish": "Matte + Shimmer",
+        "Formula": "Cruelty-Free"
+      },
+      "variants": {
+        "colors": [
+          "Warm Nude"
+        ],
+        "sizes": [
+          "12g"
+        ]
+      },
+      "image": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp",
+      "images": [
+        "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp"
+      ],
+      "seller": "Lynxes Beauty Store",
+      "deliveryDays": 2,
+      "reviews": [],
+      "createdAt": "2026-12-22T20:05:56.551Z",
+      "updatedAt": "2026-12-22T20:05:56.551Z"
+    }
+  ],
+  "carts": [],
+  "orders": []
+}
